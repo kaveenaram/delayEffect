@@ -1,0 +1,5 @@
+.DS_Store
+Builds/MacOSX/build/
+*.xcuserdatad/
+xcuserdata/
+README.md
